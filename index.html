@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>확률과 통계(2학기) 수업</title>
+<meta name="description" content="확률과 통계 2학기 수업 안내: 학습활동, 비상 옥수수, 학습지 자료, 수행평가, 문의사항">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 52 52'%3E%3Crect x='4' y='4' width='44' height='44' rx='10' fill='%23ff5a5f'/%3E%3Ccircle cx='15' cy='15' r='4' fill='%23fff'/%3E%3Ccircle cx='26' cy='26' r='4' fill='%23fff'/%3E%3Ccircle cx='37' cy='37' r='4' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="top">
+  <button class="home" id="home" aria-label="첫 화면으로" title="첫 화면으로"><svg class="mark" viewBox="0 0 52 52" aria-hidden="true">
+    <rect x="4" y="8" width="40" height="40" rx="10" fill="#c7354a"/>
+    <rect x="4" y="4" width="40" height="40" rx="10" fill="#ff5a5f"/>
+    <path d="M10 10h28" stroke="#fff" stroke-opacity=".35" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="15" cy="15" r="3.6" fill="#fff"/><circle cx="24" cy="24" r="3.6" fill="#fff"/><circle cx="33" cy="33" r="3.6" fill="#fff"/>
+  </svg></button>
+  <div class="ttl">
+    <h1>확률과 통계(2학기) 수업</h1>
+    <p><b>확률과 통계</b> 교과 학습 안내 페이지입니다. 수행평가, 학습 프로그램(비상 옥수수), 학습활동을 이곳에서 확인하세요.</p>
+  </div>
+  <div class="tools" role="group" aria-label="화면 도구">
+    <button id="fsDown" aria-label="글자 작게">가−</button>
+    <button id="fsUp" aria-label="글자 크게">가+</button>
+    <button id="full" aria-label="전체 화면">전체 화면</button>
+  </div>
+</header>
+
+<main class="deck" id="deck">
+
+<!-- 01 ─ 학습활동 -->
+<section class="pn p3" id="activity" data-label="학습활동">
+  <button class="strip" aria-label="01 학습활동 펼치기"><span class="num">01</span><span class="vt">학습활동</span>
+    <svg class="ico" viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="4" y="4" width="22" height="22" rx="5"/><circle cx="10" cy="10" r="1.6" fill="currentColor"/><circle cx="20" cy="20" r="1.6" fill="currentColor"/><circle cx="15" cy="15" r="1.6" fill="currentColor"/></svg></button>
+  <div class="body">
+    <div class="hd"><span class="num">01</span>
+      <h2><small>단원별 활동 · 수업 영상</small>학습활동</h2>
+      <svg class="art" viewBox="0 0 220 132" aria-hidden="true">
+        <g transform="translate(40 30) rotate(-12)"><rect x="4" y="6" width="70" height="70" rx="14" fill="#ffb0b5"/><rect width="70" height="70" rx="14" fill="#fff"/><g fill="#ff9196"><circle cx="18" cy="18" r="7"/><circle cx="52" cy="18" r="7"/><circle cx="35" cy="35" r="7"/><circle cx="18" cy="52" r="7"/><circle cx="52" cy="52" r="7"/></g></g>
+        <g transform="translate(128 44) rotate(14)"><rect x="4" y="6" width="60" height="60" rx="12" fill="#ffb0b5"/><rect width="60" height="60" rx="12" fill="#ffe4e4"/><g fill="#ffb0b5"><circle cx="16" cy="16" r="6"/><circle cx="44" cy="44" r="6"/></g></g>
+      </svg>
+    </div>
+    <div class="sheet">
+      <div class="call"><svg viewBox="0 0 26 26" fill="none" stroke="var(--c2)" stroke-width="2.2"><rect x="3" y="5" width="20" height="16" rx="3"/><path d="M7 10h12M7 15h8"/></svg><div>단원별 학습활동(순열·조합, 중복순열, 같은 것이 있는 순열, 중복조합 등)은 아래에서 확인할 수 있습니다.</div></div>
+      <div class="utabs" role="tablist" aria-label="단원">
+        <button role="tab" data-u="Ⅰ"><span>Ⅰ</span> 경우의 수 활동</button>
+        <button role="tab" data-u="Ⅱ"><span>Ⅱ</span> 확률 활동</button>
+        <button role="tab" data-u="Ⅲ"><span>Ⅲ</span> 통계 활동</button>
+      </div>
+      <div id="acts"></div>
+      <h3>수업 영상</h3>
+      <a class="vid" href="https://youtu.be/Ms8U_gECNd0?si=Y6GWstkaVWot8R8I" target="_blank" rel="noopener">
+        <div class="th"><svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#fff"/><path d="M26 20l18 12-18 12z" fill="#7b5cff"/></svg></div>
+        <div><b>연속확률변수와 확률밀도함수 (p.82 - 83)</b><span style="color:var(--sub)">YouTube에서 영상 보기 ↗</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- 02 ─ 비상 옥수수 -->
+<section class="pn p1" id="oksusu" data-label="비상 옥수수">
+  <button class="strip" aria-label="02 비상 옥수수 펼치기"><span class="num">02</span><span class="vt">비상 옥수수</span>
+    <svg class="ico" viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><rect x="3" y="5" width="24" height="16" rx="3"/><path d="M10 26h10M15 21v5"/></svg></button>
+  <div class="body">
+    <div class="hd"><span class="num">02</span>
+      <h2><small>학습 프로그램 안내</small>비상 옥수수(OK-SUSU)</h2>
+      <svg class="art" viewBox="0 0 220 132" aria-hidden="true">
+        <g transform="translate(110 66) rotate(28)">
+          <path d="M-30 30 C-50 0 -40 -30 -18 -44 C-34 -10 -26 14 -4 40Z" fill="#a3dcae"/>
+          <path d="M30 30 C50 0 40 -30 18 -44 C34 -10 26 14 4 40Z" fill="#86cf95"/>
+          <ellipse cx="0" cy="-8" rx="22" ry="52" fill="#fffbe8"/>
+          <g fill="#ffd36b"><circle cx="-10" cy="-40" r="5.5"/><circle cx="2" cy="-44" r="5.5"/><circle cx="12" cy="-36" r="5.5"/><circle cx="-14" cy="-26" r="5.5"/><circle cx="-2" cy="-28" r="5.5"/><circle cx="10" cy="-22" r="5.5"/><circle cx="-14" cy="-10" r="5.5"/><circle cx="-2" cy="-12" r="5.5"/><circle cx="12" cy="-6" r="5.5"/><circle cx="-12" cy="6" r="5.5"/><circle cx="0" cy="4" r="5.5"/><circle cx="12" cy="10" r="5.5"/><circle cx="-8" cy="22" r="5.5"/><circle cx="4" cy="22" r="5.5"/></g>
+          <path d="M-22 40 C-10 54 10 54 22 40 L8 30 L0 44 L-8 30Z" fill="#a3dcae"/>
+        </g>
+      </svg>
+    </div>
+    <div class="sheet">
+      <div class="call"><svg viewBox="0 0 26 26" fill="none" stroke="var(--c2)" stroke-width="2.2" stroke-linecap="round"><circle cx="13" cy="13" r="9"/><path d="M13 8v5l3 3"/></svg><div><b>비상 옥수수(OK-SUSU)</b> 사이트에서 문제 풀이 및 학습 활동을 진행합니다.</div></div>
+      <dl class="kv">
+        <dt>접속 사이트</dt><dd><a class="btn" href="https://study.ok-susu.co.kr/" target="_blank" rel="noopener">study.ok-susu.co.kr ↗</a></dd>
+        <dt>접속 방법</dt><dd>Chrome 브라우저로 접속</dd>
+        <dt>로그인 아이디</dt><dd>학교명 + 학번 (예: <code>신일여고20501</code>)</dd>
+        <dt>초기비밀번호</dt><dd><code id="okpw">a123456789!</code><button class="cp" data-copy="a123456789!">복사</button></dd>
+      </dl>
+      <div class="call gray"><svg viewBox="0 0 26 26" fill="none" stroke="#6b6b78" stroke-width="2.2" stroke-linecap="round"><path d="M9 20h8M10 23h6M13 3a7 7 0 0 0-4 12.7V18h8v-2.3A7 7 0 0 0 13 3z"/></svg><div>로그인이 안 될 경우 담당 선생님께 문의하세요.</div></div>
+      <a class="pimg" href="assets/img/poster-wide.jpg" data-img="assets/img/poster-wide.jpg" data-title="옥수수 학습 안내 포스터" aria-label="옥수수 학습 안내 포스터 크게 보기"><picture><source media="(max-width:700px)" srcset="assets/img/poster-tall.jpg"><img src="assets/img/poster-wide.jpg" alt="확률과 통계 학습 완료 인증 이벤트 포스터: 시험범위, 완벽 마스터! 옥수수 교과서학습 문제 유형 4개마다 상점 1점, 최대 10점. 사이트 study.ok-susu.co.kr, 아이디 신일여고+학번, 초기 비밀번호 a123456789!" loading="lazy"></picture></a>
+    </div>
+  </div>
+</section>
+
+<!-- 03 ─ 학습지 자료 -->
+<section class="pn p2" id="worksheets" data-label="학습지 자료">
+  <button class="strip" aria-label="03 학습지 자료 펼치기"><span class="num">03</span><span class="vt">학습지 자료</span>
+    <svg class="ico" viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><path d="M8 3h10l6 6v18H8z"/><path d="M18 3v6h6"/></svg></button>
+  <div class="body">
+    <div class="hd"><span class="num">03</span>
+      <h2><small>PORT 1~15 · 학습지 모음</small>학습지 자료</h2>
+      <svg class="art" viewBox="0 0 220 132" aria-hidden="true">
+        <g transform="translate(70 10)"><rect x="-22" y="14" width="80" height="104" rx="8" fill="#fff" fill-opacity=".45" transform="rotate(-10)"/><rect x="-6" y="8" width="80" height="104" rx="8" fill="#fff" fill-opacity=".7" transform="rotate(-4)"/><rect x="10" y="4" width="80" height="104" rx="8" fill="#fff"/>
+          <rect x="22" y="18" width="34" height="8" rx="4" fill="#ffcf57"/><rect x="22" y="36" width="56" height="5" rx="2.5" fill="#ffe9a8"/><rect x="22" y="48" width="48" height="5" rx="2.5" fill="#ffe9a8"/><rect x="22" y="60" width="56" height="5" rx="2.5" fill="#ffe9a8"/><rect x="22" y="80" width="30" height="16" rx="4" fill="#fff5d1"/></g>
+      </svg>
+    </div>
+    <div class="sheet">
+      <div id="files"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 ─ 1차 수행평가 -->
+<section class="pn p6" id="assess1" data-label="1차 수행평가">
+  <button class="strip" aria-label="04 1차 수행평가 펼치기"><span class="num">04</span><span class="vt">1차 수행평가</span>
+    <svg class="ico" viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><path d="M5 25l3-8L21 4l5 5L13 22z"/><path d="M18 7l5 5"/></svg></button>
+  <div class="body">
+    <div class="hd"><span class="num">04</span>
+      <h2><small>수행평가 안내 · 1차</small>창의적 문제 설계 및 논리적 해결 (수학 문제 만들기)</h2>
+      <svg class="art" viewBox="0 0 220 132" aria-hidden="true">
+        <g transform="translate(36 14) rotate(-4)"><rect x="4" y="6" width="104" height="110" rx="10" fill="#93e2d7"/><rect width="104" height="110" rx="10" fill="#fff"/>
+          <rect x="14" y="18" width="40" height="7" rx="3.5" fill="#c6efe9"/><rect x="14" y="34" width="76" height="6" rx="3" fill="#def7f3"/><rect x="14" y="48" width="64" height="6" rx="3" fill="#def7f3"/>
+          <rect x="30" y="64" width="44" height="34" rx="6" fill="none" stroke="#3fbfae" stroke-width="4"/><text x="52" y="90" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-weight="700" font-size="26" fill="#3fbfae">N</text></g>
+        <g transform="translate(150 20) rotate(28)"><rect width="18" height="92" rx="4" fill="#fff"/><rect y="0" width="18" height="16" rx="4" fill="#c6efe9"/><path d="M0 92 L9 112 L18 92Z" fill="#fff1d6"/><path d="M6 105 L9 112 L12 105Z" fill="#8a8896"/></g>
+      </svg>
+    </div>
+    <div class="sheet">
+      <div class="tw"><table class="stack">
+        <thead><tr><th>영역</th><th>평가 내용</th><th>평가 기준</th><th class="n">만점</th><th>제출/시행 기한</th></tr></thead>
+        <tbody>
+          <tr><td><b>창의적 문제 설계 및 논리적 해결</b></td><td>창의적 문제 설계 및 논리적 해결<br>(같은 것이 있는 순열 / 중복순열 / 중복조합 활용 문제 만들기)</td><td>아래 채점기준표 참고</td><td class="n">25점</td><td>9월</td></tr>
+        </tbody></table></div>
+      <div class="call"><svg viewBox="0 0 26 26" fill="none" stroke="var(--c2)" stroke-width="2.2" stroke-linejoin="round"><path d="M5 21l2-6L17 5l4 4-10 10z"/></svg><div>학생이 직접 조건에 맞는 확률과 통계 문제를 만들고, 풀이 과정과 답을 논리적으로 작성하는 수행평가입니다. 문제마다 자연수 <b>N</b>을 스스로 정하여 문제를 완성합니다.</div></div>
+
+      <h3>(수학문제만들기) 수행평가 일정 안내</h3>
+      <div class="tw"><table class="sch stack">
+        <thead><tr><th>학년 반</th><th>일시</th><th>비고</th></tr></thead>
+        <tbody>
+          <tr style="--rc:#b07a55"><td>2학년 6반</td><td>9월 22일(화) 6교시</td><td></td></tr>
+          <tr style="--rc:#ff7a1a"><td>2학년 7반</td><td>9월 21일(월) 5교시</td><td></td></tr>
+          <tr style="--rc:#ffc21a"><td>2학년 8반</td><td>9월 21일(월) 3교시</td><td></td></tr>
+          <tr style="--rc:#22a35a"><td>2학년 9반</td><td>9월 21일(월) 1교시</td><td></td></tr>
+          <tr style="--rc:#2f7bff"><td>2학년 10반</td><td>9월 21일(월) 2교시</td><td></td></tr>
+        </tbody></table></div>
+
+      <h3>활동지 — 문제 조건</h3>
+      <details open><summary>문제1. 같은 것이 있는 순열</summary><div>
+        <p>7개의 숫자 1, 1, 1, 1, 2, 2, <span class="nbox">N</span> 을 일렬로 나열하여 만들 수 있는 일곱자리 자연수의 개수는?</p>
+        <p><b>조건</b></p><ol><li>N은 자연수</li><li>반드시 풀이 과정에 (중복)순열, 같은 것이 있는 순열 또는 (중복)조합의 수를 기호나 식으로 나타내고, 풀이과정과 답을 작성</li></ol>
+        <div class="tw"><table><thead><tr><th>활동지 배점</th><th class="n">점수</th></tr></thead><tbody>
+          <tr><td><b>1. 문제 만들기 (3점)</b> 조건에 맞게 문제를 작성</td><td class="n">3</td></tr>
+          <tr><td>조건에 맞게 문제를 작성하지 못 함</td><td class="n">1</td></tr>
+          <tr><td><b>2. 풀이과정 (4점)</b> 같은 것이 있는 순열의 수를 구하는 식을 바르게 표현</td><td class="n">1</td></tr>
+          <tr><td>경우의 수를 바르게 구함</td><td class="n">1</td></tr>
+          <tr><td>기본점수</td><td class="n">2</td></tr></tbody></table></div>
+      </div></details>
+      <details><summary>문제2. 중복순열</summary><div>
+        <p>네 개의 숫자 0, 1, 2, 3 중에서 중복을 허용하여 만들 수 있는 <span class="nbox">N</span>자리 자연수의 개수를 구하시오.</p>
+        <p><b>조건</b></p><ol><li>N ≥ 3인 자연수</li><li>반드시 풀이 과정과 답을 작성</li></ol>
+        <div class="tw"><table><thead><tr><th>활동지 배점</th><th class="n">점수</th></tr></thead><tbody>
+          <tr><td><b>1. 문제 만들기 (3점)</b> 조건에 맞게 문제를 작성</td><td class="n">3</td></tr>
+          <tr><td>조건에 맞게 문제를 작성하지 못 함</td><td class="n">1</td></tr>
+          <tr><td><b>2. 풀이과정 (5점)</b> N의 자리수에 대한 경우의 수</td><td class="n">1</td></tr>
+          <tr><td>나머지 자리에 대한 경우의 수</td><td class="n">1</td></tr>
+          <tr><td>N자리 자연수의 개수</td><td class="n">1</td></tr>
+          <tr><td>기본점수</td><td class="n">2</td></tr></tbody></table></div>
+      </div></details>
+      <details><summary>문제3. 중복조합</summary><div>
+        <p>방정식 x + y + z = <span class="nbox">N</span> 에 대하여 다음 물음에 답하시오.</p>
+        <p>1) x, y, z가 모두 음이 아닌 정수인 해의 개수<br>2) x, y, z가 모두 자연수인 해의 개수</p>
+        <p><b>조건</b></p><ol><li>N ≥ 6인 자연수</li><li>반드시 풀이 과정에 (중복)순열, 같은 것이 있는 순열 또는 (중복)조합의 수를 기호나 식으로 나타내고, 풀이과정과 답을 작성</li><li>(2)번을 해결할 때, 자연수인 해의 조건으로 인해 변형되는 방정식을 꼭 작성</li></ol>
+        <div class="tw"><table><thead><tr><th>활동지 배점</th><th class="n">점수</th></tr></thead><tbody>
+          <tr><td><b>1. 문제 만들기 (3점)</b> 조건에 맞게 문제를 작성</td><td class="n">3</td></tr>
+          <tr><td>조건에 맞게 문제를 작성하지 못 함</td><td class="n">1</td></tr>
+          <tr><td><b>2. 풀이과정 (7점)</b> 음이 아닌 정수해의 개수를 구하기 위한 (중복)조합의 수를 바르게 표현</td><td class="n">1</td></tr>
+          <tr><td>음이 아닌 정수해의 개수를 바르게 구함</td><td class="n">1</td></tr>
+          <tr><td>자연수 해에 대하여 관련된 방정식을 바르게 세움</td><td class="n">1</td></tr>
+          <tr><td>자연수인 해에 대한 중복조합의 수를 바르게 표현</td><td class="n">1</td></tr>
+          <tr><td>자연수 해의 개수를 바르게 구함</td><td class="n">1</td></tr>
+          <tr><td>기본점수</td><td class="n">2</td></tr></tbody></table></div>
+      </div></details>
+
+      <h3 style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">채점기준 (총 25점 + 기본점수 적용)</h3>
+      <div class="tw"><table class="rub">
+        <thead><tr><th>영역</th><th>내용</th><th>기준</th><th class="n">점수</th></tr></thead>
+        <tbody id="rub"></tbody></table></div>
+      <div class="tw"><table>
+        <thead><tr><th>기본점수 및 예외</th><th class="n">점수</th></tr></thead>
+        <tbody>
+          <tr><td><b>기본점수</b></td><td class="n">9점</td></tr>
+          <tr><td>기본점수를 줄 수 없는 경우: 미인정 출결 이후 추가 응시 기회를 부여하였으나 미응시한 경우, 미제출(학번 및 성명 없는 백지 제출 포함), 평가 불응, 미인정 장기 결석으로 인하여 별도 평가가 불가능한 경우</td><td class="n">8점</td></tr>
+          <tr><td>수행평가에서의 부적절한 상황이 발생한 경우: 저작권이나 쓰기 윤리를 지키지 않은 경우, 평가 윤리를 지키지 않고 평가에 임하는 경우, AI나 인터넷 활용 금지 상황에서 활용한 경우 등으로 해석할 수 있는 상황</td><td class="n">0점</td></tr>
+        </tbody></table></div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 ─ 2차 수행평가 -->
+<section class="pn p5" id="assess2" data-label="2차 수행평가">
+  <button class="strip" aria-label="05 2차 수행평가 펼치기"><span class="num">05</span><span class="vt">2차 수행평가</span>
+    <svg class="ico" viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 25V15M13 25V10M20 25V6M26 25H4"/></svg></button>
+  <div class="body">
+    <div class="hd"><span class="num">05</span>
+      <h2><small>수행평가 안내 · 2차</small>지속가능한 수학 학습 성장 기록</h2>
+      <svg class="art" viewBox="0 0 220 132" aria-hidden="true">
+        <g transform="translate(40 18) rotate(-6)"><rect width="96" height="108" rx="10" fill="#94b9ff"/><rect x="-4" y="-4" width="96" height="108" rx="10" fill="#fff"/><rect x="8" y="18" width="60" height="6" rx="3" fill="#c9dcff"/><rect x="8" y="34" width="72" height="6" rx="3" fill="#e2ecff"/><rect x="8" y="50" width="52" height="6" rx="3" fill="#e2ecff"/><path d="M10 88 l14 -10 14 6 18 -18 18 -8" stroke="#6f9fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+        <g transform="translate(148 30)"><rect x="0" y="50" width="16" height="40" rx="5" fill="#fff" fill-opacity=".7"/><rect x="22" y="30" width="16" height="60" rx="5" fill="#fff" fill-opacity=".75"/><rect x="44" y="6" width="16" height="84" rx="5" fill="#fff"/></g>
+      </svg>
+    </div>
+    <div class="sheet">
+      <div class="call"><svg viewBox="0 0 26 26" fill="none" stroke="var(--c2)" stroke-width="2.2"><rect x="4" y="3" width="18" height="20" rx="3"/><path d="M8 9h10M8 13h10M8 17h6"/></svg>
+        <div>수업시간 학습한 내용을 바탕으로 수학적 개념·성질을 정리하고, 관련 문항과 풀이과정을 작성하는 <b>학습일지 누적형 수행평가</b>입니다. 학습일지 개수에 따라 점수가 부여됩니다.</div></div>
+
+      <h3>수행평가 2 제출방법 안내</h3>
+      <div class="call"><svg viewBox="0 0 26 26" fill="none" stroke="var(--c2)" stroke-width="2.2" stroke-linecap="round"><path d="M13 17V4M8 9l5-5 5 5M4 17v4h18v-4"/></svg><div>학습일지는 아래 사이트에 업로드하여 제출합니다.</div></div>
+      <dl class="kv">
+        <dt>웹사이트</dt><dd>클리포 <a class="btn" href="https://clipo.ai/" target="_blank" rel="noopener">clipo.ai 열기 ↗</a></dd>
+        <dt>로그인 아이디</dt><dd>학번 (예: <code>20501</code>)</dd>
+        <dt>초기 비밀번호</dt><dd>수업 시간에 안내</dd>
+        <dt>제출</dt><dd>해당하는 영역에 들어가 PDF 또는 사진으로 업로드</dd>
+      </dl>
+
+      <h3>평가 요소</h3>
+      <ol>
+        <li>수학적 개념의 정리와 수학에 관련된 내용을 정리하였는가?</li>
+        <li>제시된 개념과 문제에 대한 내용을 모두 작성하였는가?</li>
+        <li>제시된 문제에 대한 풀이과정을 적절하게 서술하였는가?</li>
+      </ol>
+
+      <h3>채점기준 (1회 평가, 총 25점)</h3>
+      <div class="calc">
+        <div><label for="jn">학습일지 <span id="jnv">15</span>개를 수행한 경우</label><input id="jn" type="range" min="0" max="15" value="15" aria-describedby="jnout"></div>
+        <output id="jnout" for="jn">25<small>점</small></output>
+      </div>
+      <div class="chips" id="chips"></div>
+      <p style="color:var(--sub);font-size:1rem;margin-top:10px">학습일지 0개 수행한 경우 기본점수 10점이며, 1개마다 1점씩 올라갑니다. 칸을 누르거나 막대를 움직여 확인하세요.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 06 ─ 문의사항 -->
+<section class="pn p4" id="qna" data-label="문의사항">
+  <button class="strip" aria-label="06 문의사항 펼치기"><span class="num">06</span><span class="vt">문의사항</span>
+    <svg class="ico" viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><path d="M4 6h22v14H13l-6 5v-5H4z"/></svg></button>
+  <div class="body">
+    <div class="hd"><span class="num">06</span>
+      <h2><small>궁금한 점을 남겨 주세요</small>문의사항</h2>
+      <svg class="art" viewBox="0 0 220 132" aria-hidden="true">
+        <path d="M40 20h110a14 14 0 0 1 14 14v46a14 14 0 0 1-14 14H90l-26 22v-22H40a14 14 0 0 1-14-14V34a14 14 0 0 1 14-14z" fill="#fff"/>
+        <text x="95" y="76" text-anchor="middle" font-family="Pretendard,sans-serif" font-weight="800" font-size="46" fill="#9a82ff">?</text>
+        <path d="M150 58h40a10 10 0 0 1 10 10v26a10 10 0 0 1-10 10h-6v14l-16-14h-18a10 10 0 0 1-10-10z" fill="#c1b2ff" fill-opacity=".55"/>
+      </svg>
+    </div>
+    <div class="sheet">
+      <div class="call"><svg viewBox="0 0 26 26" fill="none" stroke="var(--c2)" stroke-width="2.2" stroke-linejoin="round"><path d="M3 5h20v12H11l-5 4v-4H3z"/></svg><div>수업, 수행평가, 학습 프로그램 등 궁금한 점은 아래 페이지를 통해 남겨주세요</div></div>
+      <div class="grid2" style="margin-top:16px">
+        <a class="unit" style="display:flex;flex-direction:column;gap:18px;padding:22px;border-radius:18px;text-decoration:none;background:color-mix(in srgb,var(--c) 10%,#fff)" href="https://script.google.com/macros/s/AKfycbySyZ7VJ1rhQ_FQU5tZa8Vv3Xpd3WaPupIEzotxP_odAioO07jXxMnarvjoEFQ43fX-bw/exec" target="_blank" rel="noopener">
+          <b style="font-size:1.4rem">질문 남기기</b><span style="color:var(--sub)">학생용 문의 페이지 열기 ↗</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- 파일 보기 창 -->
+<div class="pv" id="pv" hidden><div class="pvc" role="dialog" aria-modal="true" aria-labelledby="pvt"><div class="pvh"><div class="pvti"><b id="pvt"></b><small id="pvn"></small></div><div class="pvbtn"><a class="pvdl" id="pvd">↓ 다운로드</a><button class="pvout" aria-label="작게">−</button><button class="pvin" aria-label="크게">+</button><button class="pvx" aria-label="닫기">×</button></div></div><div class="pvb" id="pvb"></div></div></div>
+
+<!-- 큐알 크게 보기 창 -->
+<div class="qm" id="qm" hidden><div class="qmc" role="dialog" aria-modal="true" aria-labelledby="qmt"><button class="qmx" aria-label="닫기">×</button><small id="qmu"></small><h3 id="qmt"></h3><div id="qms"></div><a id="qml" target="_blank" rel="noopener">활동 열기 ↗</a></div></div>
+
+<script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
+<script src="assets/js/activities.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
