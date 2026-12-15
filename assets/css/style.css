@@ -43,13 +43,14 @@ button{font:inherit;color:inherit;cursor:pointer}
 .hd svg.art{width:min(220px,28%);height:132px;flex:none}
 .sheet{background:#fff;color:var(--ink);margin:0 14px 14px;border-radius:20px;overflow:auto;padding:clamp(28px,3vw,44px) clamp(24px,4.5vw,64px) 56px;overscroll-behavior:contain}
 .sheet>*{max-width:1040px}
-.p1{--c:#ff7a1a;--c2:#c25400;--pc:#ffdcc4}
-.p2{--c:#ffc21a;--c2:#9a6a00;--pc:#fff0b8}
-.p3{--c:#ff5a5f;--c2:#c7354a;--pc:#ffd6d8}
-.p4{--c:#7b5cff;--c2:#5536d6;--pc:#e4dcff}
+/* 패널 색: 빨-주-노-초-파-남-보 (01 → 07) */
+.p1{--c:#ff4d4f;--c2:#c62f32;--pc:#ffd6d6}
+.p2{--c:#ff7a1a;--c2:#c25400;--pc:#ffdcc4}
+.p3{--c:#ffc21a;--c2:#9a6a00;--pc:#fff0b8}
+.p4{--c:#3fb950;--c2:#1f7a32;--pc:#d6f2d6}
 .p5{--c:#2f7bff;--c2:#1a55c9;--pc:#d6e6ff}
-.p6{--c:#14b8a6;--c2:#0b7f73;--pc:#cdf2ec}
-.p7{--c:#4caf50;--c2:#2c7a3a;--pc:#dcf3d6}
+.p6{--c:#4b4fc4;--c2:#2f3293;--pc:#cdd0f4}
+.p7{--c:#9b51e0;--c2:#6f2db0;--pc:#ecdcfb}
 .pn.on{box-shadow:0 18px 40px -22px color-mix(in srgb,var(--c) 55%,transparent)}
 .hd small{color:var(--c2);opacity:1}
 /* 첫 화면: 모두 같은 너비 */
@@ -211,3 +212,7 @@ button.file{font:inherit;color:inherit;text-align:left;cursor:pointer;width:100%
 #qms svg{width:min(62vh,100%);height:auto;display:block;margin:0 auto}
 .qmx{position:absolute;top:14px;right:14px;width:46px;height:46px;border-radius:50%;border:0;background:#f1f1f5;font-size:1.6rem;line-height:1}
 #qml{display:inline-flex;margin-top:18px;min-height:50px;align-items:center;padding:0 26px;border-radius:14px;background:#24222c;color:#fff;text-decoration:none;font-weight:800;font-size:1.05rem}
+
+/* 마무리 활동: 단축 주소 */
+.short{align-self:flex-start;display:inline-flex;align-items:center;min-height:36px;padding:2px 12px;border-radius:10px;background:#fff;border:2px solid color-mix(in srgb,var(--c) 35%,#fff);color:var(--c2);font-weight:800;font-size:1.05rem;text-decoration:none;overflow-wrap:anywhere}
+.short:hover{border-color:var(--c2)}
