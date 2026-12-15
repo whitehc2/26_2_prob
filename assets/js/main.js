@@ -126,7 +126,7 @@
     const b = e.target.closest('[data-pdf]');
     if (b) { const f = F[+b.dataset.pdf]; pvd.href = url(f); pvd.setAttribute('download', fname(f)); pvd.hidden = false; openPdf((f[0] ? 'PORT' + f[0] + ' · ' : '') + f[1], url(f)); return }
     const g = e.target.closest('[data-img]');
-    if (g) { e.preventDefault(); pvd.href = g.dataset.img; pvd.setAttribute('download', (g.dataset.title || '이미지') + '.jpg'); pvd.hidden = false; openImg(g.dataset.title || '', g.dataset.img) }
+    if (g) { e.preventDefault(); pvd.href = g.dataset.img; pvd.setAttribute('download', (g.dataset.title || '이미지') + g.dataset.img.slice(g.dataset.img.lastIndexOf('.'))); pvd.hidden = false; openImg(g.dataset.title || '', g.dataset.img) }
   });
   const card = f => `<div class="fw"><button type="button" class="file${f[0] ? '' : ' all'}" data-pdf="${F.indexOf(f)}"><span class="no">${f[0] ? '<small>PORT</small>' + f[0] : 'ALL'}</span><span><b>${f[0] ? 'PORT' + f[0] + '_' : ''}${f[1]}</b><span>PDF 보기</span></span></button><a class="dl" href="${url(f)}" download="${esc(fname(f))}" aria-label="${f[1]} 다운로드">↓ 다운로드</a></div>`;
   document.getElementById('files').innerHTML = G.map(g => `<div class="grp"><h3>${g[0]} <span>${g[1]}</span></h3><div class="files">${F.filter(f => f[0] >= g[2] && f[0] <= g[3]).map(card).join('')}</div></div>`).join('');
@@ -164,8 +164,8 @@
     if (e.target.matches('input,textarea') || e.metaKey || e.ctrlKey || e.altKey) return;
     const i = P.findIndex(p => p.classList.contains('on'));
     if (e.key === 'Escape' || e.key === '0') open(null, true);
-    else if (/^[1-6]$/.test(e.key)) open(P[+e.key - 1].id, true);
-    else if (e.key === 'ArrowRight' && !e.target.matches('details *')) open(P[Math.min(5, i + 1)].id, true);
+    else if (/^[1-9]$/.test(e.key) && P[+e.key - 1]) open(P[+e.key - 1].id, true);
+    else if (e.key === 'ArrowRight' && !e.target.matches('details *')) open(P[Math.min(P.length - 1, i + 1)].id, true);
     else if (e.key === 'ArrowLeft') open(P[Math.max(0, i < 0 ? 0 : i - 1)].id, true);
   });
 
