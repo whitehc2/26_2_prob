@@ -216,3 +216,26 @@ button.file{font:inherit;color:inherit;text-align:left;cursor:pointer;width:100%
 /* 마무리 활동: 단축 주소 */
 .short{align-self:flex-start;display:inline-flex;align-items:center;min-height:36px;padding:2px 12px;border-radius:10px;background:#fff;border:2px solid color-mix(in srgb,var(--c) 35%,#fff);color:var(--c2);font-weight:800;font-size:1.05rem;text-decoration:none;overflow-wrap:anywhere}
 .short:hover{border-color:var(--c2)}
+
+/* 마무리 활동: 주제탐구활동 예시 15선 */
+.tx-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+.tx-h span{font-size:1rem;font-weight:700;color:var(--sub)}
+.tx-sub{color:var(--sub);margin:0 0 12px}
+.tx-img{min-height:42px;padding:6px 16px;font-size:.95rem;margin-bottom:10px;cursor:zoom-in}
+.tx{--tc:#4f46e5;--tb:#eef0ff}
+.tf2{--tc:#0f8f7e;--tb:#e6f7f3}
+.tf3{--tc:#c26a00;--tb:#fff4dc}
+.tx summary{flex-wrap:wrap;background:var(--tb);border-radius:13px;color:var(--tc)}
+.tx[open] summary{border-radius:13px 13px 0 0}
+.tx summary::before{border-color:var(--tc)}
+.tx summary small{margin-left:auto;font-size:.85rem;font-weight:700;background:#fff;border-radius:999px;padding:3px 12px}
+.tx-n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:8px;background:var(--tc);color:#fff;font-size:1rem}
+.tx>div{padding:12px 14px 14px}
+.tx .tw{margin:0}
+.tx-t td{font-size:1rem;line-height:1.55}
+.tx-t td.n{color:var(--tc);text-align:center}.tx-t th.n{text-align:center}
+.tx-t td:nth-child(2){min-width:9em;width:32%}
+.tx-t td:nth-child(3){min-width:14em}
+.tx-t td:nth-child(4){width:8.5em}
+@media(max-width:600px){.tx-t td:nth-child(2),.tx-t td:nth-child(3){min-width:0;width:auto}}
+.uchip{display:inline-block;padding:6px 10px;border-radius:10px;border:1.5px solid color-mix(in srgb,var(--tc) 35%,#fff);background:color-mix(in srgb,var(--tc) 7%,#fff);color:var(--tc);font-weight:800;font-size:.9rem;line-height:1.4;text-align:center;white-space:normal}
